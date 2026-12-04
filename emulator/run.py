@@ -163,7 +163,7 @@ def tune_child(child, o):
             note(f"affinity not applied ({exc}); leaving all CPUs")
         else:
             if k32.SetProcessAffinityMask(handle, ctypes.c_size_t(mask)):
-                note(f"CPU affinity: 0x{mask:X} ({mask.bit_count()} logical CPUs)")
+                note(f"CPU affinity: 0x{mask:X} ({bin(mask).count('1')} logical CPUs)")
             else:
                 note(f"SetProcessAffinityMask failed: error {ctypes.GetLastError()}")
     if o["priority"] != "normal":

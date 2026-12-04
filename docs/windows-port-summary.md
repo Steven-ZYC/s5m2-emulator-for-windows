@@ -112,7 +112,7 @@ docs\windows-port-summary.md     本文
 4. **QEMU 进程无法创建文件**（`screendump`、`pmemsave`、`-D` 日志均 Permission denied），疑似安全软件拦截，需把 `qemu-system-aarch64.exe` 加入信任。
 5. 菜单下方有几行只有灰底没有文字，疑为 VG（gc355）画字未模拟；需对照真机确认菜单项。
 6. 一次采样看到持续 `helper_stb_mmu` 字节写循环，未定位目标地址，与逐帧绘制无关。
-7. `emulator\observe-camera.py` 缺 `import sys`。
+7. `emulator\tools\observe-camera.py` 缺 `import sys` 的问题已修复。
 
 ## 7. 后续方向
 
