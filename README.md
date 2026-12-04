@@ -1,3 +1,9 @@
+> **来源与维护说明**
+>
+> 本仓库由 [诉说与海的 Gitee Windows 移植版](https://gitee.com/qq959538810/s5m2-emulator-for-windows) 导入，基线提交为 `d66659df60bb9d6da41b14ae599a3f547b58edee`，保留原始提交历史、作者署名和 `COPYING`。
+> 这是该 Windows 版本在 GitHub 上的非官方派生维护仓库（跨平台导入，并非 GitHub 原生 Fork 关系）。本仓库后续提交仅代表本维护者的修改。
+> 另见 [wynnmod/s5m2-emulator](https://github.com/wynnmod/s5m2-emulator)：其当前主线主要面向 macOS，与这里的 Windows 移植版有较大差异。
+
 # 在 Windows（CMD）上使用 S5M2 模拟器
 
 本文件说明 Windows 原生的构建与启动方式：全程在 **CMD** 里操作，不需要 WSL、Linux 或 macOS，也不需要运行任何 `.sh` 脚本。原有 macOS 流程（`build.sh` / `run.sh`）保持不变。
